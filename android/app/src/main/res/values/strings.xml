@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">合衫工作台</string>
+    <string name="title_activity_main">合衫工作台</string>
+    <string name="package_name">online.fanrensuyi.qc.mobile</string>
+    <string name="custom_url_scheme">online.fanrensuyi.qc.mobile</string>
+</resources>

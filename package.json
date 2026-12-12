@@ -1,0 +1,19 @@
+{
+  "name": "hs-workbench-mobile",
+  "version": "1.0.0",
+  "description": "合衫操盘台 · 合衫工作台 移动端封装工程 (Android / iOS)",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/ios": "^7.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^7.2.0"
+  }
+}

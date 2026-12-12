@@ -1,0 +1,26 @@
+{
+  "appId": "online.fanrensuyi.qc.mobile",
+  "appName": "合衫工作台",
+  "webDir": "www",
+  "backgroundColor": "#0a0b0e",
+  "server": {
+    "url": "https://qc-qc.fanrensuyi.online",
+    "cleartext": false,
+    "allowNavigation": [
+      "qc-qc.fanrensuyi.online",
+      "*.fanrensuyi.online"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#0a0b0e",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "backgroundColor": "#0a0b0e",
+    "contentInset": "automatic",
+    "scrollEnabled": true,
+    "allowsLinkPreview": false
+  }
+}
